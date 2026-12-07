@@ -1,0 +1,2 @@
+<resources><style name="Theme.HybridSmartDashboard" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+<item name="colorPrimary">#123B56</item><item name="colorPrimaryVariant">#0A2638</item><item name="colorSecondary">#00A896</item><item name="android:statusBarColor">#0A2638</item><item name="android:navigationBarColor">#0A2638</item></style></resources>

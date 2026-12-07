@@ -1,0 +1,3 @@
+Included: dashboard UI, explicit simulator, Bluetooth Classic SPP ELM327 generic PID polling, N/A handling, provisional indicator, generic threshold health notices, local SQLite history.
+Not included: Prius-enhanced hybrid battery/inverter diagnostics, Toyota DTC interpretation, BLE/Wi-Fi, validated 1–5h forecasting, certified efficiency score, real Prius/adapter testing.
+The source project is packaged but has not been compiled on your PC or validated with a physical vehicle.
